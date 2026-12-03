@@ -16,7 +16,7 @@ Choose **Delete App** on your iPhone to remove Bricko and its local data. Manage
 
 ## Support and this website
 
-If you email Bricko support, the developer receives your email address and anything you choose to include. The developer uses that information to respond to your request and keeps it only as needed for support, security, or legal obligations. You can request deletion of support messages by emailing the address below.
+If you email Bricko support, the developer receives your email address and anything you choose to include. The developer uses that information to respond to your request and keeps it only as needed for support, security, or legal obligations.
 
 GitHub Pages hosts this policy. GitHub handles visits to this website under its own privacy statement. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
